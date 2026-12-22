@@ -5,6 +5,8 @@
 # Require statement will ensure this test is run with this extension loaded
 require azure
 
+require httpfs
+
 require-env AZURE_TENANT_ID
 
 require-env AZURE_CLIENT_ID

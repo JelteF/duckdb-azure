@@ -5,3 +5,6 @@ duckdb_extension_load(azure
     SOURCE_DIR ${CMAKE_CURRENT_LIST_DIR}
     LOAD_TESTS
 )
+
+# Requests are sent with the HTTP client of httpfs
+include("${EXTENSION_CONFIG_BASE_DIR}/httpfs.cmake")
