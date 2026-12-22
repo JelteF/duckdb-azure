@@ -7,6 +7,8 @@ require-env ENABLE_DATA_INTEGRITY
 
 require azure
 
+require httpfs
+
 require parquet
 
 require-env DUCKDB_AZURE_PERSISTENT_SECRET_AVAILABLE

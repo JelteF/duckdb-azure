@@ -3,6 +3,8 @@
 
 require azure
 
+require httpfs
+
 require-env ABFSS_STORAGE_ACCOUNT
 
 require-env ABFSS_DATA_DIR

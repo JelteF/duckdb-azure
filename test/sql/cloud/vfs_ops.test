@@ -5,6 +5,8 @@
 # Require statement will ensure this test is run with this extension loaded
 require azure
 
+require httpfs
+
 require-env ABFSS_STORAGE_ACCOUNT
 
 require-env AZ_STORAGE_ACCOUNT
